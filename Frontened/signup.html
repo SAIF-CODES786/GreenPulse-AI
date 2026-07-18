@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | GreenPulse AI</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<section id="auth">
+
+    <div class="auth-card">
+
+        <h1>Create Account 🚀</h1>
+
+        <p class="auth-subtitle">Join GreenPulse AI and start making smarter environmental decisions.</p>
+
+        <form id="signupForm">
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group password-group">
+                <label>Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="signupPassword" placeholder="Create password" required>
+
+                    <span id="toggleSignupPassword">👁️</span>
+                </div>
+            </div>
+
+            <div class="input-group password-group">
+                <label>Confirm Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+
+                    <span id="toggleConfirmPassword">👁️</span>
+                </div>
+            </div>
+
+            <button type="submit" class="auth-btn">
+                Create Account
+            </button>
+
+        </form>
+
+        <p class="auth-footer">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+    </div>
+
+</section>
+
+<script src="JS/app.js"></script>
+
+</body>
+</html>

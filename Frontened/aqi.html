@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQI Prediction | GreenPulse AI</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <header class="dashboard-nav">
+
+        <h2 class="logo">
+    <i class="fa-solid fa-leaf logo-icon"></i>
+    GreenPulse AI
+</h2>
+
+        <div class="nav-right">
+         <a href="profile.html" class="profile-link">
+          <span>
+    <i class="fa-solid fa-user"></i>
+    Welcome, User
+</span>
+</a>
+
+
+            
+                <button class="logout-btn">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    Logout
+</button>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Page Heading -->
+
+    <section class="page-header">
+
+       <h1>
+    <i class="fa-solid fa-wind page-icon"></i>
+    AQI Prediction
+</h1>
+
+        <p>
+            Predict Air Quality Index using environmental parameters.
+        </p>
+
+    </section>
+
+
+    <!-- AQI Form -->
+
+    <section class="aqi-form-section">
+
+        <form class="aqi-form">
+            <p class="form-note">
+               Enter environmental parameters to predict the Air Quality Index.
+            </p>
+
+            <div class="input-group">
+                <label>City Name</label>
+                <input type="text" placeholder="Enter City">
+            </div>
+
+            <div class="input-group">
+                <label>Temperature (°C)</label>
+                <input type="number" placeholder="Enter Temperature">
+            </div>
+
+            <div class="input-group">
+                <label>Humidity (%)</label>
+                <input type="number" placeholder="Enter Humidity">
+            </div>
+
+            <div class="input-group">
+                <label>Wind Speed (km/h)</label>
+                <input type="number" placeholder="Enter Wind Speed">
+            </div>
+
+            <div class="input-group">
+                <label>PM2.5</label>
+                <input type="number" placeholder="Enter PM2.5">
+            </div>
+
+            <div class="input-group">
+                <label>PM10</label>
+                <input type="number" placeholder="Enter PM10">
+            </div>
+
+            <button class="predict-btn">
+
+                Predict AQI
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <section class="prediction-result">
+
+    <h2>Prediction Result</h2>
+
+    <div class="result-card">
+
+        <h1>78</h1>
+
+        <span class="aqi-status">
+    <i class="fa-solid fa-circle"></i>
+    Moderate
+</span>
+
+        <p>Air Quality Index</p>
+
+        <div class="result-info">
+
+            <div>
+                <h3>Category</h3>
+                <p>Moderate</p>
+            </div>
+
+            <div>
+                <h3>Health Risk</h3>
+                <p>Low</p>
+            </div>
+
+            <div>
+                <h3>Prediction Time</h3>
+                <p>18 Jul 2026</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="health-section">
+
+    <h2>
+    <i class="fa-solid fa-heart-pulse"></i>
+    Health Recommendation
+</h2>
+
+    <div class="health-card">
+
+        <ul>
+
+            <li><i class="fa-solid fa-circle-check"></i> Outdoor activities are safe.</li>
+
+            <li><i class="fa-solid fa-circle-check"></i> Drink plenty of water.</li>
+
+           <li><i class="fa-solid fa-circle-check"></i> Sensitive people should wear a mask if needed.</li>
+
+            <li><i class="fa-solid fa-circle-check"></i> Monitor AQI regularly.</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<section class="aqi-history">
+
+    <h2>
+    <i class="fa-solid fa-clock-rotate-left"></i>
+    Previous AQI Predictions
+</h2> 
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Date</th>
+                <th>City</th>
+                <th>AQI</th>
+                <th>Status</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>18 Jul</td>
+                <td>Delhi</td>
+                <td>78</td>
+                <td>Moderate</td>
+            </tr>
+
+            <tr>
+                <td>17 Jul</td>
+                <td>Noida</td>
+                <td>92</td>
+                <td>Poor</td>
+            </tr>
+
+            <tr>
+                <td>16 Jul</td>
+                <td>Ghaziabad</td>
+                <td>55</td>
+                <td>Good</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+</body>
+</html>

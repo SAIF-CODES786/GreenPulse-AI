@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste Prediction | GreenPulse AI</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <header class="dashboard-nav">
+
+       <h2 class="logo">
+    <i class="fa-solid fa-leaf logo-icon"></i>
+    GreenPulse AI
+</h2>
+
+        <div class="nav-right">
+
+           <span>
+                 <a href="profile.html" class="profile-link">
+    <i class="fa-solid fa-user"></i>
+    Welcome, User
+</span>
+</a>
+
+            <button class="logout-btn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Page Heading -->
+    <section class="page-header">
+
+    <h1>
+    <i class="fa-solid fa-recycle page-icon"></i>
+    Waste Detection
+</h1>
+
+    <p>
+        Upload an image to classify waste and get recycling recommendations.
+    </p>
+
+</section>
+
+
+    <!-- Waste Form -->
+  
+    <section class="upload-section">
+
+    <div class="upload-card">
+
+     <h2>
+    <i class="fa-solid fa-camera upload-title-icon"></i>
+    Upload Waste Image
+</h2>
+
+        <p>Upload an image to classify waste.</p>
+
+        <label for="wasteImage" class="upload-box">
+
+        <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+
+            <h3>Click to Upload</h3>
+
+            <p>or Drag & Drop</p>
+
+            <small>PNG, JPG, JPEG</small>
+
+        </label>
+
+        <input
+            type="file"
+            id="wasteImage"
+            accept="image/*"
+            hidden
+        >
+
+        <button class="predict-btn">
+            Detect Waste
+        </button>
+
+    </div>
+
+</section>
+
+<section class="prediction-result">
+
+    <h2>Detection Result</h2>
+
+    <div class="result-card">
+
+        <h1>Organic Waste</h1>
+
+        <span class="aqi-status">
+             <i class="fa-solid fa-circle-check"></i>
+92% Confidence
+        </span>
+
+        <p>Predicted Waste Category</p>
+
+        <div class="result-info">
+
+            <div>
+                <h3>Category</h3>
+                <p>Organic</p>
+            </div>
+
+            <div>
+                <h3>Confidence</h3>
+                <p>92%</p>
+            </div>
+
+            <div>
+                <h3>Detection Time</h3>
+                <p>18 Jul 2026</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="health-section">
+
+    <h2>
+    <i class="fa-solid fa-recycle"></i>
+    Recycling Recommendation
+</h2>
+
+    <div class="health-card">
+
+        <ul>
+
+            <li><i class="fa-solid fa-circle-check"></i>Dispose in organic waste bin.</li>
+
+            <li><i class="fa-solid fa-circle-check"></i>Can be composted.</li>
+
+            <li><i class="fa-solid fa-circle-check"></i>Avoid mixing with plastic waste.</li>
+
+            <li><i class="fa-solid fa-circle-check"></i>Helps reduce landfill waste.</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section class="aqi-history">
+
+    <h2>
+    <i class="fa-solid fa-clock-rotate-left"></i>
+    Previous Waste Detections
+</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Date</th>
+                <th>Waste Type</th>
+                <th>Confidence</th>
+                <th>Recommendation</th>
+                <th>Status</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>18 Jul</td>
+                <td>Organic</td>
+                <td>92%</td>
+                <td>Compost</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>17 Jul</td>
+                <td>Plastic</td>
+                <td>95%</td>
+                <td>Recycle</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>16 Jul</td>
+                <td>Paper</td>
+                <td>89%</td>
+                <td>Recycle</td>
+                <td>Completed</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | GreenPulse AI</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+   <header class="dashboard-nav">
+   
+    <h2 class="logo">
+    <i class="fa-solid fa-leaf logo-icon"></i>
+    GreenPulse AI
+    </h2>
+
+    <div class="nav-right">
+    <a href="profile.html" class="profile-link">
+        <span>
+         <i class="fa-solid fa-user"></i>
+          Welcome, User
+       </span>
+    </a>
+
+        <button class="logout-btn">
+           <i class="fa-solid fa-right-from-bracket"></i>
+               Logout
+        </button>
+
+    </div>
+</header>
+<section class="dashboard-header">
+    
+    <h1>
+    <i class="fa-solid fa-chart-line"></i>
+    Environmental Monitoring Dashboard
+    </h1>
+
+    <p>
+        Monitor air quality, visibility and waste predictions
+        from one place.
+    </p>
+
+</section>
+
+<section class="dashboard-cards">
+
+    <div class="card" onclick=window.location.href="aqi.html">
+
+    <h3>
+    <i class="fa-solid fa-wind card-icon"></i>
+    AQI Prediction
+    </h3>
+
+    <h1>78</h1>
+
+    <span class="status good">Moderate</span>
+
+    <p>Current Air Quality Index</p>
+
+    <button>AQI</button>
+
+    </div>
+
+    <div class="card" onclick=window.location.href="visibility.html">
+
+   <h3>
+    <i class="fa-solid fa-eye card-icon"></i>
+    Visibility
+  </h3>
+
+    <h1>12 km</h1>
+
+    <span class="status good">Clear</span>
+
+    <p>Current Visibility</p>
+
+    <button>Visibility</button>
+
+    </div>
+   <div class="card" onclick=window.location.href="waste.html">
+
+   <h3>
+    <i class="fa-solid fa-recycle card-icon"></i>
+    Waste Detection
+   </h3>
+
+    <h1>Organic</h1>
+
+    <span class="status good">92% Confidence</span>
+
+    <p>Last Detection</p>
+
+    <button>Waste</button>
+
+    </div>
+   <div class="card" onclick=window.location.href="history.html">
+
+    <h3>
+    <i class="fa-solid fa-clock-rotate-left card-icon"></i>
+    History
+    </h3>
+
+    <h1>28</h1>
+
+    <span class="status good">Predictions</span>
+
+    <p>Total Predictions</p>
+
+    <button>History</button>
+
+    </div>
+
+</section>
+
+<section class="quick-actions">
+
+    <h2>Quick Actions</h2>
+
+    <div class="action-grid">
+
+        <a href="aqi.html" class="action-btn">
+           <i class="fa-solid fa-wind"></i>
+           Predict AQI
+        </a>
+
+        <a href="visibility.html" class="action-btn">
+            <i class="fa-solid fa-eye"></i>
+            Check Visibility
+        </a>
+
+        <a href="waste.html" class="action-btn">
+           <i class="fa-solid fa-recycle"></i>
+           Detect Waste
+        </a>
+
+        <a href="history.html" class="action-btn">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            View History
+        </a>
+
+    </div>
+
+</section>
+
+<section class="recent-predictions">
+
+    <h2>Recent Predictions</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>AQI</th>
+                <th>Visibility</th>
+                <th>Waste</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>18 Jul</td>
+                <td>78</td>
+                <td>12 km</td>
+                <td>Organic</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>17 Jul</td>
+                <td>65</td>
+                <td>10 km</td>
+                <td>Plastic</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>16 Jul</td>
+                <td>92</td>
+                <td>8 km</td>
+                <td>Mixed</td>
+                <td>Completed</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<section class="tips-section">
+
+    <h2>
+    <i class="fa-solid fa-lightbulb"></i>
+    Environmental Tip
+    </h2>
+
+    <div class="tip-card">
+        <p>
+            Planting just one tree can absorb approximately
+            <strong>22 kg of CO₂</strong> every year.
+        </p>
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <h3>GreenPulse AI</h3>
+
+    <p>
+        Smart Environmental Monitoring System
+    </p>
+
+    <p>
+        © 2026 GreenPulse AI | Built for Smart India Hackathon
+    </p>
+
+</footer>
+
+</body>
+</html>
