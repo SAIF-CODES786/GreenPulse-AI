@@ -1,0 +1,10 @@
+light_type,particle_density,humidity,distance,label
+0,20,40,250,Safe
+1,60,70,120,Risky
+2,85,90,50,Unreliable
+0,25,35,280,Safe
+1,75,80,90,Risky
+2,95,95,30,Unreliable
+0,30,45,240,Safe
+1,65,75,110,Risky
+2,90,92,40,Unreliable

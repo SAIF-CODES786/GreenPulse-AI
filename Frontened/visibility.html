@@ -60,7 +60,7 @@ Logout
 
     <section class="aqi-form-section">
 
-    <form class="aqi-form">
+    <form class="aqi-form" id="visibilityForm">
 
         <p class="form-note">
             Enter environmental parameters to predict visibility.
@@ -68,35 +68,36 @@ Logout
 
         <div class="input-group">
             <label>City Name</label>
-            <input type="text" placeholder="Enter City">
+            <input type="text" id="cityName" placeholder="Enter City">
         </div>
 
         <div class="input-group">
             <label>Temperature (°C)</label>
-            <input type="number" placeholder="Enter Temperature">
+            <input type="number" id="temperature" placeholder="Enter Temperature">
         </div>
 
         <div class="input-group">
             <label>Humidity (%)</label>
-            <input type="number" placeholder="Enter Humidity">
+            <input type="number" id="humidity" placeholder="Enter Humidity">
         </div>
 
         <div class="input-group">
             <label>Wind Speed (km/h)</label>
-            <input type="number" placeholder="Enter Wind Speed">
+            <input type="number" id="windSpeed" placeholder="Enter Wind Speed">
         </div>
 
         <div class="input-group">
             <label>Pressure (hPa)</label>
-            <input type="number" placeholder="Enter Pressure">
+            <input type="number" id="pressure" placeholder="Enter Pressure">
         </div>
 
         <div class="input-group">
             <label>Fog Density (%)</label>
-            <input type="number" placeholder="Enter Fog Density">
+            <input type="number" id="fogDensity" placeholder="Enter Fog Density">
         </div>
 
-        <button class="predict-btn">
+        <button type="submit"
+        class="predict-btn">
             Predict Visibility
         </button>
 
@@ -109,9 +110,9 @@ Logout
 
     <div class="result-card">
 
-        <h1>12 km</h1>
+        <h1 id="visibilityResult">--</h1>
 
-        <span class="aqi-status">
+        <span class="aqi-status" id="visibilityStatus">
             <i class="fa-solid fa-circle"></i>
 Clear
         </span>
@@ -122,17 +123,17 @@ Clear
 
             <div>
                 <h3>Visibility Level</h3>
-                <p>Clear</p>
+                <p id="visibilityLevel">--</p>
             </div>
 
             <div>
                 <h3>Driving Condition</h3>
-                <p>Safe</p>
+                <p id="drivingCondition">--</p>
             </div>
 
             <div>
                 <h3>Prediction Time</h3>
-                <p>18 Jul 2026</p>
+                <p id="predictionTime">--</p>
             </div>
 
         </div>
@@ -151,15 +152,9 @@ Clear
 
     <div class="health-card">
 
-        <ul>
+        <ul id="recommendationList">
 
-            <li><i class="fa-solid fa-circle-check"></i> Safe for driving.</li>
-
-            <li><i class="fa-solid fa-circle-check"></i>Flights are operating normally.</li>
-
-            <li><i class="fa-solid fa-circle-check"></i>Road visibility is clear.</li>
-
-            <li><i class="fa-solid fa-circle-check"></i>No fog warning.</li>
+            
 
 
         </ul>
@@ -190,37 +185,22 @@ Clear
 
         </thead>
 
-        <tbody>
+        <tbody id="historyTable">
 
-            <tr>
-                <td>18 Jul</td>
-                <td>Delhi</td>
-                <td>12 km</td>
-                <td>Clear</td>
-                <td>Completed</td>
-            </tr>
+            <!-- Previous predictions will be dynamically added here -->
 
-            <tr>
-                <td>17 Jul</td>
-                <td>Noida</td>
-                <td>8 km</td>
-                <td>Moderate</td>
-                <td>Completed</td>
-            </tr>
-
-            <tr>
-                <td>16 Jul</td>
-                <td>Ghaziabad</td>
-                <td>3 km</td>
-                <td>Fog</td>
-                <td>Completed</td>
-            </tr>
+            
 
         </tbody>
 
     </table>
 
 </section>
+<script src="JS/app.js"></script>
+<script src="JS/visibility.js"></script>
+<script>
+    checkAuth();
+</script>
 
 </body>
 </html>

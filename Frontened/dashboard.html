@@ -20,13 +20,21 @@
 
     <div class="nav-right">
     <a href="profile.html" class="profile-link">
-        <span>
-         <i class="fa-solid fa-user"></i>
-          Welcome, User
-       </span>
-    </a>
 
-        <button class="logout-btn">
+    <img
+        id="profileImage"
+        src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+        alt="Profile"
+        class="profile-image"
+    >
+
+    <span>
+        Welcome,
+        <span id="userName">User</span>
+    </span>
+
+</a>
+        <button id="logoutBtn" class="logout-btn">
            <i class="fa-solid fa-right-from-bracket"></i>
                Logout
         </button>
@@ -56,11 +64,15 @@
     AQI Prediction
     </h3>
 
-    <h1>78</h1>
+    <h1 id="aqiValue">--</h1>
 
-    <span class="status good">Moderate</span>
+<span class="status good" id="aqiStatus">Loading...</span>
 
     <p>Current Air Quality Index</p>
+
+    <p class="prediction-count">
+    Total Predictions: <span id="aqiCount">0</span>
+</p>
 
     <button>AQI</button>
 
@@ -73,9 +85,9 @@
     Visibility
   </h3>
 
-    <h1>12 km</h1>
+    <h1 id="visibilityValue">--</h1>
 
-    <span class="status good">Clear</span>
+<span class="status good" id="visibilityStatus">Loading...</span>
 
     <p>Current Visibility</p>
 
@@ -89,9 +101,9 @@
     Waste Detection
    </h3>
 
-    <h1>Organic</h1>
+   <h1 id="wasteType">--</h1>
 
-    <span class="status good">92% Confidence</span>
+<span class="status good" id="wasteConfidence">Loading...</span>
 
     <p>Last Detection</p>
 
@@ -105,7 +117,7 @@
     History
     </h3>
 
-    <h1>28</h1>
+    <h1 id="historyCount">0</h1>
 
     <span class="status good">Predictions</span>
 
@@ -114,6 +126,24 @@
     <button>History</button>
 
     </div>
+
+   <div class="card" onclick="window.location.href='saved.html'">
+
+    <h3>
+        <i class="fa-solid fa-bookmark card-icon"></i>
+        Saved Predictions
+    </h3>
+
+    <h1 id="savedCount">0</h1>
+
+    <span class="status good">Saved</span>
+
+    <p>Total Saved Predictions</p>
+
+    <button>Saved</button>
+
+</div>
+
 
 </section>
 
@@ -163,31 +193,23 @@
             </tr>
         </thead>
 
-        <tbody>
+        <tbody id="historyTableBody">
 
             <tr>
-                <td>18 Jul</td>
-                <td>78</td>
-                <td>12 km</td>
-                <td>Organic</td>
-                <td>Completed</td>
-            </tr>
 
-            <tr>
-                <td>17 Jul</td>
-                <td>65</td>
-                <td>10 km</td>
-                <td>Plastic</td>
-                <td>Completed</td>
-            </tr>
+<td id="recentDate">--</td>
 
-            <tr>
-                <td>16 Jul</td>
-                <td>92</td>
-                <td>8 km</td>
-                <td>Mixed</td>
-                <td>Completed</td>
-            </tr>
+<td id="recentAqi">--</td>
+
+<td id="recentVisibility">--</td>
+
+<td id="recentWaste">--</td>
+
+<td id="recentStatus">--</td>
+
+</tr>
+
+          
 
         </tbody>
 
@@ -224,6 +246,12 @@
     </p>
 
 </footer>
+<script src="JS/auth.js"></script>
+<script src="JS/dashboard.js"></script>
 
+
+<script>
+    checkAuth();
+</script>
 </body>
 </html>

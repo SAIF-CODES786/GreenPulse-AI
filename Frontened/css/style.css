@@ -935,7 +935,6 @@ color:#00E676;
 }
 
 
-
 /* ================= Dashboard ================= */
 
 .dashboard-nav{
@@ -1181,7 +1180,6 @@ tr:not(:last-child){
     color:#ccc;
     margin:8px 0;
 }
-
 /* ================= AQI PAGE ================= */
 
 .page-header{
@@ -1732,4 +1730,185 @@ tr:not(:last-child){
 
 .profile-link:active{
     color:#00E676;
+}
+
+
+.profile-image{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-right:10px;
+    border:2px solid #4CAF50;
+}
+
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.6);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.modal-content{
+    width:400px;
+    background:#0f172a;
+    padding:30px;
+    border-radius:12px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.modal-content input{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+.close{
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+    text-align:right;
+}
+
+
+
+.profile-header{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:30px;
+}
+
+.profile-image{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #16c34a;
+    margin-bottom:15px;
+}
+
+.upload-btn{
+    width:auto;
+    padding:10px 18px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:8px;
+    background:#16c34a;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+}
+
+.upload-btn:hover{
+    background:#11963a;
+}
+
+
+.why-card{
+    opacity: 0.4;
+    transition: .3s;
+}
+
+
+.active-achievement{
+    opacity: 1;
+    border: 2px solid #00ff88;
+    box-shadow: 0 0 20px rgba(0,255,136,.4);
+    transform: translateY(-5px);
+}
+
+
+
+.why-section{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+}
+
+.why-section h2{
+    margin-bottom:25px;
+    font-size:2rem;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+
+.weather-search {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.weather-search-box {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.weather-result {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.weather-card {
+    width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    display: block;
+}
+
+
+#cityInput{
+    width:320px;
+    height:45px;
+    padding:0 15px;
+    border-radius:10px;
+}
+
+#searchBtn{
+    height:45px;
+    padding:0 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+
+.excellent{
+    background:#00d26a;
+    color:white;
+}
+
+.good{
+    background:#2196f3;
+    color:white;
+}
+
+.moderate{
+    background:#ff9800;
+    color:white;
+}
+
+.poor{
+    background:#e53935;
+    color:white;
 }

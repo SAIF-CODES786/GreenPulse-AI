@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather | GreenPulse AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<header class="dashboard-nav">
+
+    <h2 class="logo">
+        <i class="fa-solid fa-leaf logo-icon"></i>
+        GreenPulse AI
+    </h2>
+
+    <div class="nav-right">
+
+        <a href="profile.html" class="profile-link">
+
+            <img
+                id="profileImage"
+                src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+                class="profile-image"
+                alt="Profile">
+
+            <span>
+                Welcome,
+                <span id="userName">User</span>
+            </span>
+
+        </a>
+
+        <button id="logoutBtn" class="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </button>
+
+    </div>
+
+</header>
+
+<section class="dashboard-header">
+
+    <h1>
+        <i class="fa-solid fa-cloud-sun"></i>
+        Weather Prediction
+    </h1>
+
+    <p>
+        Check real-time weather conditions for any city.
+    </p>
+
+</section>
+
+<section class="weather-search">
+
+    <div class="weather-search-box">
+
+        <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter City Name">
+
+        <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search
+        </button>
+
+    </div>
+
+</section>
+
+<section class="weather-result">
+
+    <div class="weather-card" id="weatherCard">
+
+        <img id="weatherIcon" alt="Weather Icon">
+
+        <h2 id="cityName">City</h2>
+
+        <p id="country">Country</p>
+
+        <div class="weather-details">
+
+            <p>
+                🌡 Temperature :
+                <span id="temperature">--</span>
+            </p>
+
+            <p>  
+    🤗 Feels Like :  
+    <span id="feelsLike">--</span>  
+</p>
+
+            <p>
+                💧 Humidity :
+                <span id="humidity">--</span>
+            </p>
+
+            <p>
+                🌬 Wind Speed :
+                <span id="windSpeed">--</span>
+            </p>
+
+            <p>
+                ☁ Condition :
+                <span id="condition">--</span>
+            </p>
+
+            <p>
+                📝 Description :
+                <span id="description">--</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <h3>GreenPulse AI</h3>
+
+    <p>Smart Environmental Monitoring System</p>
+
+    <p>© 2026 GreenPulse AI | Built for Smart India Hackathon</p>
+
+</footer>
+
+<script src="JS/auth.js"></script>
+<script src="JS/weather.js"></script>
+
+<script>
+    checkAuth();
+</script>
+
+</body>
+</html>

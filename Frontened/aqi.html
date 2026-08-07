@@ -62,40 +62,19 @@
 
     <section class="aqi-form-section">
 
-        <form class="aqi-form">
+        <form class="aqi-form" id="aqiForm">
             <p class="form-note">
                Enter environmental parameters to predict the Air Quality Index.
             </p>
 
             <div class="input-group">
-                <label>City Name</label>
-                <input type="text" placeholder="Enter City">
-            </div>
-
-            <div class="input-group">
-                <label>Temperature (°C)</label>
-                <input type="number" placeholder="Enter Temperature">
-            </div>
-
-            <div class="input-group">
-                <label>Humidity (%)</label>
-                <input type="number" placeholder="Enter Humidity">
-            </div>
-
-            <div class="input-group">
-                <label>Wind Speed (km/h)</label>
-                <input type="number" placeholder="Enter Wind Speed">
-            </div>
-
-            <div class="input-group">
-                <label>PM2.5</label>
-                <input type="number" placeholder="Enter PM2.5">
-            </div>
-
-            <div class="input-group">
-                <label>PM10</label>
-                <input type="number" placeholder="Enter PM10">
-            </div>
+    <label>Select Date & Time</label>
+    <input
+        type="datetime-local"
+        id="predictionDate"
+        required
+    >
+</div>
 
             <button class="predict-btn">
 
@@ -113,11 +92,11 @@
 
     <div class="result-card">
 
-        <h1>78</h1>
+        <h1 id="aqiResult">--</h1>
 
-        <span class="aqi-status">
+        <span class="aqi-status" id="aqiStatus">
     <i class="fa-solid fa-circle"></i>
-    Moderate
+    --
 </span>
 
         <p>Air Quality Index</p>
@@ -126,22 +105,35 @@
 
             <div>
                 <h3>Category</h3>
-                <p>Moderate</p>
+                <p id="aqiCategory">--</p>
             </div>
 
             <div>
                 <h3>Health Risk</h3>
-                <p>Low</p>
+                <p id="healthRisk">--</p>
             </div>
 
             <div>
                 <h3>Prediction Time</h3>
-                <p>18 Jul 2026</p>
+                <p id="predictionTime">--</p>
             </div>
 
         </div>
 
     </div>
+
+
+    <div style="text-align:center;margin-top:20px;">
+
+<button
+id="savePredictionBtn"
+class="predict-btn">
+
+Save Prediction
+
+</button>
+
+</div>
 
 </section>
 
@@ -155,18 +147,9 @@
 
     <div class="health-card">
 
-        <ul>
+       <ul id="recommendationList">
 
-            <li><i class="fa-solid fa-circle-check"></i> Outdoor activities are safe.</li>
-
-            <li><i class="fa-solid fa-circle-check"></i> Drink plenty of water.</li>
-
-           <li><i class="fa-solid fa-circle-check"></i> Sensitive people should wear a mask if needed.</li>
-
-            <li><i class="fa-solid fa-circle-check"></i> Monitor AQI regularly.</li>
-
-        </ul>
-
+</ul>
     </div>
 
 </section>
@@ -192,34 +175,20 @@
 
         </thead>
 
-        <tbody>
-
-            <tr>
-                <td>18 Jul</td>
-                <td>Delhi</td>
-                <td>78</td>
-                <td>Moderate</td>
-            </tr>
-
-            <tr>
-                <td>17 Jul</td>
-                <td>Noida</td>
-                <td>92</td>
-                <td>Poor</td>
-            </tr>
-
-            <tr>
-                <td>16 Jul</td>
-                <td>Ghaziabad</td>
-                <td>55</td>
-                <td>Good</td>
-            </tr>
-
-        </tbody>
+        <tbody id="historyTable">
+            <!-- History rows will be dynamically added here -->
 
     </table>
 
 </section>
+<script src="JS/app.js"></script>
+<script src="JS/aqi.js"></script>
 
+
+
+
+<script>
+    checkAuth();
+</script>
 </body>
 </html>

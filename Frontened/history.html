@@ -67,7 +67,7 @@
             AQI Predictions
         </h3>
 
-        <h2>152</h2>
+        <h2 id="aqiCount">0</h2>
 
         <p>Total Predictions</p>
 
@@ -80,7 +80,7 @@
             Visibility Predictions
         </h3>
 
-        <h2>89</h2>
+        <h2 id="visibilityCount">0</h2>
 
         <p>Total Predictions</p>
 
@@ -93,7 +93,7 @@
             Waste Detections
         </h3>
 
-        <h2>67</h2>
+        <h2 id="wasteCount">0</h2>
 
         <p>Total Detections</p>
 
@@ -125,46 +125,9 @@
 
         </thead>
 
-        <tbody>
+        <tbody id="historyTableBody">
 
-            <tr>
-                <td>18 Jul 2026</td>
-                <td><i class="fa-solid fa-wind"></i> AQI</td>
-                <td>78 (Moderate)</td>
-                <td>Completed</td>
-                <td>
-                    <button class="view-btn">
-                        <i class="fa-solid fa-eye"></i>
-                        View
-                    </button>
-                </td>
-            </tr>
-
-            <tr>
-                <td>18 Jul 2026</td>
-                <td><i class="fa-solid fa-eye"></i> Visibility</td>
-                <td>12 km</td>
-                <td>Completed</td>
-                <td>
-                    <button class="view-btn">
-                        <i class="fa-solid fa-eye"></i>
-                        View
-                    </button>
-                </td>
-            </tr>
-
-            <tr>
-                <td>18 Jul 2026</td>
-                <td><i class="fa-solid fa-recycle"></i> Waste</td>
-                <td>Organic</td>
-                <td>Completed</td>
-                <td>
-                    <button class="view-btn">
-                        <i class="fa-solid fa-eye"></i>
-                        View
-                    </button>
-                </td>
-            </tr>
+          
 
         </tbody>
 
@@ -184,25 +147,28 @@
 
         <div class="detail-item">
             <span>Prediction Type</span>
-            <h3><i class="fa-solid fa-wind"></i> AQI Prediction</h3>
+            <h3 id="detailType">--</h3>
         </div>
 
         <div class="detail-item">
             <span>Result</span>
-            <h3>78 (Moderate)</h3>
+            <h3 id="detailResult">--</h3>
         </div>
 
         <div class="detail-item">
             <span>Date</span>
-            <h3>18 Jul 2026</h3>
+            <h3 id="detailDate">--</h3>
         </div>
 
         <div class="detail-item">
             <span class="status-badge">Status</span>
-            <h3 class="completed">
-                <i class="fa-solid fa-circle-check"></i>
-                Completed
-            </h3>
+           <h3
+class="completed"
+id="detailStatus">
+
+Completed
+
+</h3> 
         </div>
 
     </div>
@@ -269,6 +235,11 @@
 
 </footer>
 
+<script src="JS/app.js"></script>
+<script src="JS/history.js"></script>
 
+<script>
+    checkAuth();
+</script>
 </body>
 </html>
